@@ -1,5 +1,8 @@
 # COVID-19 Data Integration, Analysis & Visualization Platform
 
+![COVID project cover](https://raw.githubusercontent.com/Rohith-gargula/Rohith-gargula/main/gallery/COVID-cover.svg)
+
+
 An end-to-end data engineering platform that integrates structured COVID-19
 epidemiological data from **Snowflake**, supplementary semi-structured data
 from **MongoDB**, exposes it through a cached **FastAPI** backend, and
@@ -10,7 +13,12 @@ forecasting, regional clustering, and SQL pattern recognition
 > Built as the capstone project for the Accenture Modern Data Engineering
 > Bootcamp (2026).
 
+<details>
+<summary>Architecture</summary>
+
 ![Architecture](docs/architecture.png)
+
+</details>
 
 ## Why this project
 
